@@ -1,0 +1,10 @@
+.env
+.venv/
+.localpkgs/
+.wheelsite/
+wheels/
+.packages/
+.tmp/
+__pycache__/
+pages/__pycache__/
+src/__pycache__/
